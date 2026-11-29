@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-11-28T16:04:09.141598+00:00",
+  "last_run_utc": "2026-11-29T16:06:44.163915+00:00",
   "confirmed_total": 27,
   "pending_internal": 42,
   "google_news_added": 0,
   "publisher_feeds_added": 0,
   "gdelt_added": 0,
   "bing_and_alerts_added": 0,
-  "google_news_query_errors": 2,
+  "google_news_query_errors": 0,
   "schema_version": 2,
   "status_legend": {
     "ok": "Every request completed without a technical error. This does not guarantee complete monitoring coverage.",
@@ -16,44 +16,44 @@
     "not_run": "The connector made no requests in this run."
   },
   "run": {
-    "started_utc": "2026-11-28T16:01:33.748195+00:00",
-    "finished_utc": "2026-11-28T16:04:09.141687+00:00",
-    "duration_seconds": 155.4,
-    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/46162913206"
+    "started_utc": "2026-11-29T16:03:44.069310+00:00",
+    "finished_utc": "2026-11-29T16:06:44.164025+00:00",
+    "duration_seconds": 180.1,
+    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/46281850501"
   },
   "connectors": {
     "google_news": {
       "label": "Google News",
-      "status": "partial",
-      "last_attempt_utc": "2026-11-28T16:02:52.532945+00:00",
-      "last_success_utc": "2026-11-28T16:02:52.532945+00:00",
+      "status": "ok",
+      "last_attempt_utc": "2026-11-29T16:05:00.377986+00:00",
+      "last_success_utc": "2026-11-29T16:05:00.377986+00:00",
       "consecutive_failures": 0,
       "requests": 42,
-      "failed_requests": 2,
-      "items_fetched": 114,
+      "failed_requests": 0,
+      "items_fetched": 123,
       "new_confirmed": 0,
-      "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "last_error": null
     },
     "bing": {
       "label": "Bing",
       "status": "ok",
-      "last_attempt_utc": "2026-11-28T16:03:53.148032+00:00",
-      "last_success_utc": "2026-11-28T16:03:53.148032+00:00",
+      "last_attempt_utc": "2026-11-29T16:06:10.303956+00:00",
+      "last_success_utc": "2026-11-29T16:06:10.303956+00:00",
       "consecutive_failures": 0,
       "requests": 4,
       "failed_requests": 0,
-      "items_fetched": 40,
+      "items_fetched": 37,
       "new_confirmed": 0,
       "last_error": null
     },
     "gdelt": {
       "label": "GDELT",
-      "status": "error",
-      "last_attempt_utc": "2026-11-28T16:03:41.574068+00:00",
-      "last_success_utc": "2026-11-27T17:19:42.171031+00:00",
-      "consecutive_failures": 1,
+      "status": "partial",
+      "last_attempt_utc": "2026-11-29T16:05:55.718241+00:00",
+      "last_success_utc": "2026-11-29T16:05:55.718241+00:00",
+      "consecutive_failures": 0,
       "requests": 3,
-      "failed_requests": 3,
+      "failed_requests": 2,
       "items_fetched": 0,
       "new_confirmed": 0,
       "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -61,14 +61,14 @@
     "publisher_rss": {
       "label": "Publisher RSS",
       "status": "partial",
-      "last_attempt_utc": "2026-11-28T16:03:17.836172+00:00",
-      "last_success_utc": "2026-11-28T16:03:17.836172+00:00",
+      "last_attempt_utc": "2026-11-29T16:05:27.991145+00:00",
+      "last_success_utc": "2026-11-29T16:05:27.991145+00:00",
       "consecutive_failures": 0,
       "requests": 8,
       "failed_requests": 3,
       "items_fetched": 111,
       "new_confirmed": 0,
-      "last_error": "ParseError: not well-formed (invalid token): line 1, column 2583",
+      "last_error": "ParseError: not well-formed (invalid token): line 31, column 32",
       "feeds": [
         {
           "name": "Мілітарний",
@@ -124,7 +124,7 @@
           "status": "error",
           "items_fetched": 0,
           "new_confirmed": 0,
-          "last_error": "ParseError: not well-formed (invalid token): line 1, column 2583"
+          "last_error": "ParseError: not well-formed (invalid token): line 31, column 32"
         }
       ]
     },
@@ -142,11 +142,11 @@
     }
   },
   "google_news_verification": {
-    "candidates_checked": 1,
+    "candidates_checked": 0,
     "publisher_opened": 0,
-    "publisher_unavailable": 1,
+    "publisher_unavailable": 0,
     "mention_absent": 0,
     "confirmed": 0,
-    "already_known": 113
+    "already_known": 123
   }
 }
