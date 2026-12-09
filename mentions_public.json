@@ -736,7 +736,8 @@
     "matched_queries": [
       "\"Artem Veselov\"",
       "\"Artem Veselov\" \"drone\"",
-      "\"Triada Robotics\""
+      "\"Triada Robotics\"",
+      "\"Veselov\" \"Triada Robotics\""
     ],
     "platform": "Media",
     "categories": [
