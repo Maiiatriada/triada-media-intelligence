@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-12-12T00:19:32.568607+00:00",
+  "last_run_utc": "2026-12-12T23:00:26.045245+00:00",
   "confirmed_total": 29,
   "pending_internal": 44,
   "google_news_added": 0,
   "publisher_feeds_added": 0,
   "gdelt_added": 0,
   "bing_and_alerts_added": 0,
-  "google_news_query_errors": 1,
+  "google_news_query_errors": 0,
   "schema_version": 2,
   "status_legend": {
     "ok": "Every request completed without a technical error. This does not guarantee complete monitoring coverage.",
@@ -16,29 +16,29 @@
     "not_run": "The connector made no requests in this run."
   },
   "run": {
-    "started_utc": "2026-12-12T00:16:14.116732+00:00",
-    "finished_utc": "2026-12-12T00:19:32.568720+00:00",
-    "duration_seconds": 198.5,
-    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/48904457326"
+    "started_utc": "2026-12-12T22:57:32.005764+00:00",
+    "finished_utc": "2026-12-12T23:00:26.045352+00:00",
+    "duration_seconds": 174.0,
+    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/49037289955"
   },
   "connectors": {
     "google_news": {
       "label": "Google News",
-      "status": "partial",
-      "last_attempt_utc": "2026-12-12T00:17:22.343448+00:00",
-      "last_success_utc": "2026-12-12T00:17:22.343448+00:00",
+      "status": "ok",
+      "last_attempt_utc": "2026-12-12T22:58:43.935048+00:00",
+      "last_success_utc": "2026-12-12T22:58:43.935048+00:00",
       "consecutive_failures": 0,
       "requests": 42,
-      "failed_requests": 1,
-      "items_fetched": 129,
+      "failed_requests": 0,
+      "items_fetched": 127,
       "new_confirmed": 0,
-      "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "last_error": null
     },
     "bing": {
       "label": "Bing",
       "status": "ok",
-      "last_attempt_utc": "2026-12-12T00:18:52.818671+00:00",
-      "last_success_utc": "2026-12-12T00:18:52.818671+00:00",
+      "last_attempt_utc": "2026-12-12T22:59:56.107239+00:00",
+      "last_success_utc": "2026-12-12T22:59:56.107239+00:00",
       "consecutive_failures": 0,
       "requests": 4,
       "failed_requests": 0,
@@ -49,11 +49,11 @@
     "gdelt": {
       "label": "GDELT",
       "status": "partial",
-      "last_attempt_utc": "2026-12-12T00:18:39.567853+00:00",
-      "last_success_utc": "2026-12-12T00:18:39.567853+00:00",
+      "last_attempt_utc": "2026-12-12T22:59:48.095628+00:00",
+      "last_success_utc": "2026-12-12T22:59:48.095628+00:00",
       "consecutive_failures": 0,
       "requests": 3,
-      "failed_requests": 1,
+      "failed_requests": 2,
       "items_fetched": 0,
       "new_confirmed": 0,
       "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -61,8 +61,8 @@
     "publisher_rss": {
       "label": "Publisher RSS",
       "status": "partial",
-      "last_attempt_utc": "2026-12-12T00:18:09.899646+00:00",
-      "last_success_utc": "2026-12-12T00:18:09.899646+00:00",
+      "last_attempt_utc": "2026-12-12T22:59:27.986397+00:00",
+      "last_success_utc": "2026-12-12T22:59:27.986397+00:00",
       "consecutive_failures": 0,
       "requests": 8,
       "failed_requests": 3,
@@ -117,7 +117,7 @@
           "status": "error",
           "items_fetched": 0,
           "new_confirmed": 0,
-          "last_error": "TimeoutError: The read operation timed out"
+          "last_error": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "name": "UNITED24 Media",
@@ -147,6 +147,6 @@
     "publisher_unavailable": 0,
     "mention_absent": 0,
     "confirmed": 0,
-    "already_known": 129
+    "already_known": 127
   }
 }
