@@ -1,9 +1,9 @@
 {
-  "last_run_utc": "2026-12-10T23:52:26.453332+00:00",
+  "last_run_utc": "2026-12-12T00:19:32.568607+00:00",
   "confirmed_total": 29,
   "pending_internal": 44,
   "google_news_added": 0,
-  "publisher_feeds_added": 1,
+  "publisher_feeds_added": 0,
   "gdelt_added": 0,
   "bing_and_alerts_added": 0,
   "google_news_query_errors": 1,
@@ -16,17 +16,17 @@
     "not_run": "The connector made no requests in this run."
   },
   "run": {
-    "started_utc": "2026-12-10T23:49:47.809700+00:00",
-    "finished_utc": "2026-12-10T23:52:26.453460+00:00",
-    "duration_seconds": 158.6,
-    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/48676048891"
+    "started_utc": "2026-12-12T00:16:14.116732+00:00",
+    "finished_utc": "2026-12-12T00:19:32.568720+00:00",
+    "duration_seconds": 198.5,
+    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/48904457326"
   },
   "connectors": {
     "google_news": {
       "label": "Google News",
       "status": "partial",
-      "last_attempt_utc": "2026-12-10T23:50:53.107108+00:00",
-      "last_success_utc": "2026-12-10T23:50:53.107108+00:00",
+      "last_attempt_utc": "2026-12-12T00:17:22.343448+00:00",
+      "last_success_utc": "2026-12-12T00:17:22.343448+00:00",
       "consecutive_failures": 0,
       "requests": 42,
       "failed_requests": 1,
@@ -37,20 +37,20 @@
     "bing": {
       "label": "Bing",
       "status": "ok",
-      "last_attempt_utc": "2026-12-10T23:52:06.261625+00:00",
-      "last_success_utc": "2026-12-10T23:52:06.261625+00:00",
+      "last_attempt_utc": "2026-12-12T00:18:52.818671+00:00",
+      "last_success_utc": "2026-12-12T00:18:52.818671+00:00",
       "consecutive_failures": 0,
       "requests": 4,
       "failed_requests": 0,
-      "items_fetched": 37,
+      "items_fetched": 40,
       "new_confirmed": 0,
       "last_error": null
     },
     "gdelt": {
       "label": "GDELT",
       "status": "partial",
-      "last_attempt_utc": "2026-12-10T23:51:52.196352+00:00",
-      "last_success_utc": "2026-12-10T23:51:52.196352+00:00",
+      "last_attempt_utc": "2026-12-12T00:18:39.567853+00:00",
+      "last_success_utc": "2026-12-12T00:18:39.567853+00:00",
       "consecutive_failures": 0,
       "requests": 3,
       "failed_requests": 1,
@@ -61,19 +61,19 @@
     "publisher_rss": {
       "label": "Publisher RSS",
       "status": "partial",
-      "last_attempt_utc": "2026-12-10T23:51:29.807092+00:00",
-      "last_success_utc": "2026-12-10T23:51:29.807092+00:00",
+      "last_attempt_utc": "2026-12-12T00:18:09.899646+00:00",
+      "last_success_utc": "2026-12-12T00:18:09.899646+00:00",
       "consecutive_failures": 0,
       "requests": 8,
       "failed_requests": 3,
-      "items_fetched": 110,
-      "new_confirmed": 1,
+      "items_fetched": 109,
+      "new_confirmed": 0,
       "last_error": "ParseError: not well-formed (invalid token): line 1, column 2583",
       "feeds": [
         {
           "name": "Мілітарний",
           "status": "ok",
-          "items_fetched": 1,
+          "items_fetched": 0,
           "new_confirmed": 0,
           "last_error": null
         },
@@ -102,7 +102,7 @@
           "name": "ITC.ua",
           "status": "ok",
           "items_fetched": 50,
-          "new_confirmed": 1,
+          "new_confirmed": 0,
           "last_error": null
         },
         {
@@ -117,7 +117,7 @@
           "status": "error",
           "items_fetched": 0,
           "new_confirmed": 0,
-          "last_error": "HTTPError: HTTP Error 404: Not Found"
+          "last_error": "TimeoutError: The read operation timed out"
         },
         {
           "name": "UNITED24 Media",
@@ -142,11 +142,11 @@
     }
   },
   "google_news_verification": {
-    "candidates_checked": 1,
+    "candidates_checked": 0,
     "publisher_opened": 0,
-    "publisher_unavailable": 1,
+    "publisher_unavailable": 0,
     "mention_absent": 0,
     "confirmed": 0,
-    "already_known": 128
+    "already_known": 129
   }
 }
