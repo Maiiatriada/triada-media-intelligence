@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-12-21T16:46:21.164175+00:00",
+  "last_run_utc": "2026-12-22T14:53:46.049586+00:00",
   "confirmed_total": 29,
   "pending_internal": 46,
   "google_news_added": 0,
   "publisher_feeds_added": 0,
   "gdelt_added": 0,
   "bing_and_alerts_added": 0,
-  "google_news_query_errors": 0,
+  "google_news_query_errors": 8,
   "schema_version": 2,
   "status_legend": {
     "ok": "Every request completed without a technical error. This does not guarantee complete monitoring coverage.",
@@ -16,29 +16,29 @@
     "not_run": "The connector made no requests in this run."
   },
   "run": {
-    "started_utc": "2026-12-21T16:42:54.556318+00:00",
-    "finished_utc": "2026-12-21T16:46:21.164306+00:00",
-    "duration_seconds": 206.6,
-    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/50849117032"
+    "started_utc": "2026-12-22T14:50:35.821685+00:00",
+    "finished_utc": "2026-12-22T14:53:46.049711+00:00",
+    "duration_seconds": 190.2,
+    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/51087320556"
   },
   "connectors": {
     "google_news": {
       "label": "Google News",
-      "status": "ok",
-      "last_attempt_utc": "2026-12-21T16:44:06.428889+00:00",
-      "last_success_utc": "2026-12-21T16:44:06.428889+00:00",
+      "status": "partial",
+      "last_attempt_utc": "2026-12-22T14:51:42.757937+00:00",
+      "last_success_utc": "2026-12-22T14:51:42.757937+00:00",
       "consecutive_failures": 0,
       "requests": 42,
-      "failed_requests": 0,
-      "items_fetched": 126,
+      "failed_requests": 8,
+      "items_fetched": 103,
       "new_confirmed": 0,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "bing": {
       "label": "Bing",
       "status": "ok",
-      "last_attempt_utc": "2026-12-21T16:45:57.857617+00:00",
-      "last_success_utc": "2026-12-21T16:45:57.857617+00:00",
+      "last_attempt_utc": "2026-12-22T14:53:26.584380+00:00",
+      "last_success_utc": "2026-12-22T14:53:26.584380+00:00",
       "consecutive_failures": 0,
       "requests": 4,
       "failed_requests": 0,
@@ -48,12 +48,12 @@
     },
     "gdelt": {
       "label": "GDELT",
-      "status": "error",
-      "last_attempt_utc": "2026-12-21T16:45:42.194333+00:00",
-      "last_success_utc": "2026-12-18T13:46:55.773260+00:00",
-      "consecutive_failures": 3,
+      "status": "partial",
+      "last_attempt_utc": "2026-12-22T14:53:14.756981+00:00",
+      "last_success_utc": "2026-12-22T14:53:14.756981+00:00",
+      "consecutive_failures": 0,
       "requests": 3,
-      "failed_requests": 3,
+      "failed_requests": 2,
       "items_fetched": 0,
       "new_confirmed": 0,
       "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -61,8 +61,8 @@
     "publisher_rss": {
       "label": "Publisher RSS",
       "status": "partial",
-      "last_attempt_utc": "2026-12-21T16:45:11.528272+00:00",
-      "last_success_utc": "2026-12-21T16:45:11.528272+00:00",
+      "last_attempt_utc": "2026-12-22T14:52:43.362215+00:00",
+      "last_success_utc": "2026-12-22T14:52:43.362215+00:00",
       "consecutive_failures": 0,
       "requests": 8,
       "failed_requests": 3,
@@ -147,6 +147,6 @@
     "publisher_unavailable": 0,
     "mention_absent": 0,
     "confirmed": 0,
-    "already_known": 126
+    "already_known": 103
   }
 }
