@@ -7,6 +7,7 @@
     "published_at": "2026-12-10T08:00:00+00:00",
     "keyword": "\"Triada Robotics\"",
     "matched_queries": [
+      "\"BRAVO\" \"Triada Robotics\"",
       "\"TRIADA ROBOTICS\" BRAVO",
       "\"Triada Robotics\""
     ],
@@ -401,6 +402,22 @@
     ],
     "verification_method": "manual_publisher_review",
     "platform": "Media"
+  },
+  {
+    "id": "6e2e72f6b9a0afa308da408dba63df224d55ae475797e84f9d3d13a1ec8f2169",
+    "title": "“Do You Want to See the Ukrainian Flag Over Warsaw?”: Russians Use Fake Accounts to Discredit Ukrspecsystems - Мілітарний",
+    "source": "Мілітарний",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaTRNUTUydFByVVhTQVJMSllNMUZ2d3RaSkVSMXdhS0M4NGlNZjJDQnpUTUtUUnptcFhTenl1YmMyTDhxQkZvdDlEaktUZzVVREpYbFVBbDVObjJ1NkViNTFPQTZVZkJuemwxRkJ1SUNXaVVqUDZJZUNqWXFwOTdTbUZxWmFKNHhqMFByczQ3ZWhJNlpxZU5KdWdZeHM5ZzdlOU1GX2dJMndzc05JT1k1bVdYNkowcUUwVlFfS3NKMkZud1ViRU5vMnZiNzNHTzFnUDlz?oc=5",
+    "published_at": "2026-08-18T07:00:00+00:00",
+    "keyword": "\"Artem Veselov\" \"drone\"",
+    "matched_queries": [
+      "\"Artem Veselov\" \"drone\""
+    ],
+    "status": "review",
+    "platform": "Media",
+    "categories": [
+      "CEO"
+    ]
   },
   {
     "id": "manual-1-20260813",
