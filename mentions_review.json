@@ -507,7 +507,9 @@
     "keyword": "\"Artem Veselov\"",
     "status": "review",
     "matched_queries": [
-      "\"Artem Veselov\""
+      "\"Artem Veselov\"",
+      "\"Triada Robotics\"",
+      "\"Veselov\" \"Triada Robotics\""
     ],
     "platform": "Media"
   },
