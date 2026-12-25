@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-12-24T14:45:21.450064+00:00",
+  "last_run_utc": "2026-12-25T14:37:37.994690+00:00",
   "confirmed_total": 29,
   "pending_internal": 47,
   "google_news_added": 0,
   "publisher_feeds_added": 0,
   "gdelt_added": 0,
   "bing_and_alerts_added": 0,
-  "google_news_query_errors": 0,
+  "google_news_query_errors": 2,
   "schema_version": 2,
   "status_legend": {
     "ok": "Every request completed without a technical error. This does not guarantee complete monitoring coverage.",
@@ -16,44 +16,44 @@
     "not_run": "The connector made no requests in this run."
   },
   "run": {
-    "started_utc": "2026-12-24T14:42:09.605758+00:00",
-    "finished_utc": "2026-12-24T14:45:21.450199+00:00",
-    "duration_seconds": 191.8,
-    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/51607021884"
+    "started_utc": "2026-12-25T14:34:56.458618+00:00",
+    "finished_utc": "2026-12-25T14:37:37.994815+00:00",
+    "duration_seconds": 161.5,
+    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence/actions/runs/51800515313"
   },
   "connectors": {
     "google_news": {
       "label": "Google News",
-      "status": "ok",
-      "last_attempt_utc": "2026-12-24T14:43:18.799140+00:00",
-      "last_success_utc": "2026-12-24T14:43:18.799140+00:00",
+      "status": "partial",
+      "last_attempt_utc": "2026-12-25T14:36:04.771706+00:00",
+      "last_success_utc": "2026-12-25T14:36:04.771706+00:00",
       "consecutive_failures": 0,
       "requests": 42,
-      "failed_requests": 0,
-      "items_fetched": 127,
+      "failed_requests": 2,
+      "items_fetched": 118,
       "new_confirmed": 0,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "bing": {
       "label": "Bing",
       "status": "ok",
-      "last_attempt_utc": "2026-12-24T14:44:55.999619+00:00",
-      "last_success_utc": "2026-12-24T14:44:55.999619+00:00",
+      "last_attempt_utc": "2026-12-25T14:37:30.167909+00:00",
+      "last_success_utc": "2026-12-25T14:37:30.167909+00:00",
       "consecutive_failures": 0,
       "requests": 4,
       "failed_requests": 0,
-      "items_fetched": 40,
+      "items_fetched": 37,
       "new_confirmed": 0,
       "last_error": null
     },
     "gdelt": {
       "label": "GDELT",
       "status": "partial",
-      "last_attempt_utc": "2026-12-24T14:44:43.343848+00:00",
-      "last_success_utc": "2026-12-24T14:44:43.343848+00:00",
+      "last_attempt_utc": "2026-12-25T14:37:19.103645+00:00",
+      "last_success_utc": "2026-12-25T14:37:19.103645+00:00",
       "consecutive_failures": 0,
       "requests": 3,
-      "failed_requests": 1,
+      "failed_requests": 2,
       "items_fetched": 0,
       "new_confirmed": 0,
       "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -61,8 +61,8 @@
     "publisher_rss": {
       "label": "Publisher RSS",
       "status": "partial",
-      "last_attempt_utc": "2026-12-24T14:44:19.041829+00:00",
-      "last_success_utc": "2026-12-24T14:44:19.041829+00:00",
+      "last_attempt_utc": "2026-12-25T14:36:52.302514+00:00",
+      "last_success_utc": "2026-12-25T14:36:52.302514+00:00",
       "consecutive_failures": 0,
       "requests": 8,
       "failed_requests": 3,
@@ -89,7 +89,7 @@
           "status": "error",
           "items_fetched": 0,
           "new_confirmed": 0,
-          "last_error": "ParseError: syntax error: line 1, column 0"
+          "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
         },
         {
           "name": "dev.ua",
@@ -147,6 +147,6 @@
     "publisher_unavailable": 0,
     "mention_absent": 0,
     "confirmed": 0,
-    "already_known": 127
+    "already_known": 118
   }
 }
